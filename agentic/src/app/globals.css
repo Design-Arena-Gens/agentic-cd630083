@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 120% at 100% 0%, rgba(255, 124, 76, 0.12), transparent),
+    radial-gradient(140% 140% at 0% 120%, rgba(0, 174, 255, 0.18), transparent),
+    #070815;
+}
+
+.bg-surface {
+  background:
+    linear-gradient(135deg, rgba(19, 22, 42, 0.92), rgba(9, 11, 24, 0.9)),
+    rgba(6, 8, 19, 1);
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(18, 21, 35, 0.78), rgba(12, 14, 26, 0.9));
+  box-shadow:
+    0 40px 100px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.upload-gradient {
+  background:
+    linear-gradient(120deg, rgba(0, 194, 255, 0.15), transparent),
+    linear-gradient(300deg, rgba(255, 128, 0, 0.18), transparent),
+    rgba(14, 16, 30, 0.88);
+}
+
+.badge-glow {
+  box-shadow: 0 0 0 1px rgba(0, 200, 255, 0.35), 0 0 35px rgba(0, 200, 255, 0.25);
+}
